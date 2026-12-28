@@ -1,0 +1,7 @@
+
+> soilsense-ai@0.1.0 typecheck
+> tsc -b --noEmit
+
+src/components/shared/LanguageToggle.tsx(46,36): error TS2345: Argument of type '"tet"' is not assignable to parameter of type 'LanguageCode'.
+src/components/shared/LanguageToggle.tsx(47,23): error TS2367: This comparison appears to be unintentional because the types 'LanguageCode' and '"tet"' have no overlap.
+src/components/shared/LanguageToggle.tsx(50,11): error TS2367: This comparison appears to be unintentional because the types 'LanguageCode' and '"tet"' have no overlap.

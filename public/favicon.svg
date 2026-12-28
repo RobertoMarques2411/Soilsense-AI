@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#173E2C"/>
+  <!-- Soil layers -->
+  <path d="M12 41C20 38 28 43 36 40C42 38 48 39 52 40V46C44 49 36 44 26 47C20 49 15 47 12 46V41Z" fill="#A96847"/>
+  <path d="M12 47C20 45 28 50 38 47C44 45 48 46 52 47V50C52 52.2 50.2 54 48 54H16C13.8 54 12 52.2 12 50V47Z" fill="#C59A53"/>
+  <!-- Stem -->
+  <path d="M32 41V27" stroke="#DCE6D5" stroke-width="3" stroke-linecap="round"/>
+  <!-- Leaf left -->
+  <path d="M32 30C24 30 18 24 18 16C26 16 32 22 32 30Z" fill="#6F8B63"/>
+  <!-- Leaf right -->
+  <path d="M32 27C32 19 38 13 46 13C46 21 40 27 32 27Z" fill="#DCE6D5"/>
+  <!-- Subtle intelligence node -->
+  <circle cx="32" cy="14" r="2.2" fill="#C59A53"/>
+</svg>
