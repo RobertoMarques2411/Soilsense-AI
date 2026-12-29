@@ -31,7 +31,7 @@ const STEPS = [
 ]
 
 export function SoilAnalysisWizardPage() {
-  const { t, i18n } = useTranslation()
+  const { i18n } = useTranslation()
   const { gardens, addAssessment, preferences } = useApp()
   const navigate = useNavigate()
   const [params] = useSearchParams()

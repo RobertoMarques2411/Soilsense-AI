@@ -352,22 +352,18 @@ export function runDiagnosisEngine(
     ]),
   )
 
-  const titleCode = `${input.plantName || 'Plant'} — ${
+  const title = `${input.plantName || 'Plant'} — ${
     causes.length === 1 && causes[0].id === 'unknown_insufficient'
       ? 'Insufficient Information Screening'
       : `Preliminary Screening (${causes.length} plausible factor${causes.length === 1 ? '' : 's'})`
   }`
-
-  const titleKey = `${input.plantName?.toLowerCase() || 'plant'}__screening_${causes.length}_${topCause?.id || 'unknown'}`
-
-  const summaryKey = `${input.plantName?.toLowerCase() || 'plant'}__summary_${topCause?.id || 'unknown'}`
 
   const summary =
     causes[0].id === 'unknown_insufficient'
       ? `There is not yet enough structured evidence to narrow down why ${input.plantName || 'your plant'} is struggling. Review the missing information and perform basic root-zone checks first.`
       : `Based on the available observations for ${input.plantName || 'your plant'}, multiple contributing factors remain plausible — led by: ${causes
           .slice(0, 2)
-          .map((c) => c.factorCode)
+          .map((c) => c.factor)
           .join('; ')}. These are rule-based screening possibilities, not a confirmed diagnosis.`
 
   const dataSources: DiagnosisResult['dataSources'] = ['rule_based', 'user_reported']

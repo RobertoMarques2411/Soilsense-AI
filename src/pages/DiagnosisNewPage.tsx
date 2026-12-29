@@ -220,19 +220,19 @@ export function DiagnosisNewPage() {
         {/* Root Zone & Observations */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
           {[
-            { key: 'leafColor', label: t('diagnosis.leafColorPattern') },
-            { key: 'leafShape', label: t('diagnosis.leafShape') },
-            { key: 'wilting', label: t('diagnosis.wiltingPattern') },
-            { key: 'stuntedGrowth', label: t('diagnosis.stuntedGrowth') },
-            { key: 'rootCondition', label: t('diagnosis.rootCondition') },
-            { key: 'floweringFruitingIssue', label: t('diagnosis.floweringFruiting') },
-            { key: 'soilMoisture', label: t('diagnosis.soilMoisture') },
-            { key: 'drainage', label: t('diagnosis.drainageSpeed') },
-            { key: 'compaction', label: t('diagnosis.soilFirmness') },
-            { key: 'wateringFrequency', label: t('diagnosis.wateringFrequency') },
-            { key: 'sunlightExposure', label: t('diagnosis.sunlightExposure') },
-            { key: 'fertilizerHistory', label: t('diagnosis.fertilizerHistory') },
-            { key: 'weatherConditions', label: t('diagnosis.recentWeather') },
+            { key: 'leafColor', label: t('diagnosis.leafColorPattern'), options: ['unknown', 'normal_green', 'yellow_lower', 'yellow_overall', 'pale', 'purple_tinge', 'brown_edges'] },
+            { key: 'leafShape', label: t('diagnosis.leafShape'), options: ['unknown', 'normal', 'curled', 'small', 'deformed', 'spots_lesions'] },
+            { key: 'wilting', label: t('diagnosis.wiltingPattern'), options: ['none', 'midday_recovery', 'persistent_dry', 'persistent_wet'] },
+            { key: 'stuntedGrowth', label: t('diagnosis.stuntedGrowth'), options: ['unknown', 'no', 'yes'] },
+            { key: 'rootCondition', label: t('diagnosis.rootCondition'), options: ['not_checked', 'healthy_white', 'restricted_shallow', 'dark_mushy'] },
+            { key: 'floweringFruitingIssue', label: t('diagnosis.floweringFruiting'), options: ['none', 'poor_flowering', 'poor_fruiting', 'flower_drop'] },
+            { key: 'soilMoisture', label: t('diagnosis.soilMoisture'), options: ['unknown', 'dry', 'moist', 'saturated'] },
+            { key: 'drainage', label: t('diagnosis.drainageSpeed'), options: ['unknown', 'fast', 'normal', 'slow', 'standing_water'] },
+            { key: 'compaction', label: t('diagnosis.soilFirmness'), options: ['unknown', 'loose', 'moderately_firm', 'hard_compacted'] },
+            { key: 'wateringFrequency', label: t('diagnosis.wateringFrequency'), options: ['unknown', 'multiple_daily', 'daily', 'every_2_3_days', 'weekly', 'rare'] },
+            { key: 'sunlightExposure', label: t('diagnosis.sunlightExposure'), options: ['unknown', 'full_sun', 'partial_shade', 'low_light'] },
+            { key: 'fertilizerHistory', label: t('diagnosis.fertilizerHistory'), options: ['unknown', 'none', 'organic', 'chemical_recent', 'heavy_chemical'] },
+            { key: 'weatherConditions', label: t('diagnosis.recentWeather'), options: ['unknown', 'normal', 'heavy_rain', 'dry_hot', 'cool_cloudy'] },
           ].map((f) => (
             <div key={f.key} className="muted-surface p-3 space-y-1">
               <label htmlFor={`df-${f.key}`} className="text-xs font-bold block">{f.label}</label>

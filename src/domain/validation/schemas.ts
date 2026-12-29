@@ -8,7 +8,7 @@ export const DemoSessionSchema = z.object({
     displayName: z.string().min(1),
     role: z.enum(['demo_visitor', 'local_prototype_user']),
     experienceLevel: z.enum(['beginner', 'intermediate', 'experienced']),
-    language: z.enum(['en', 'id']),
+    language: z.enum(['en', 'id', 'tet']),
     isDemo: z.boolean(),
   }),
   mode: z.enum(['demo', 'none']),
@@ -19,7 +19,7 @@ export const DemoSessionSchema = z.object({
 
 export const UserPreferenceSchema = z.object({
   version: z.literal(1),
-  language: z.enum(['en', 'id']),
+  language: z.enum(['en', 'id', 'tet']),
   theme: z.enum(['light', 'dark']),
   favoriteCropIds: z.array(z.string()),
   bookmarkedArticleSlugs: z.array(z.string()),

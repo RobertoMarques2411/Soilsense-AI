@@ -61,7 +61,14 @@ export function LanguageSwitcher({ className }: { className?: string }) {
   )
 }
 
-function MenuItem({ children, role, selected, onSelect }: any) {
+interface MenuItemProps {
+  children: React.ReactNode
+  role: string
+  selected: boolean
+  onSelect: () => void
+}
+
+function MenuItem({ children, role, selected, onSelect }: MenuItemProps) {
   return (
     <div
       role={role}
