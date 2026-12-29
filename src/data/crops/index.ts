@@ -4,7 +4,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'tomato',
     commonName: 'Tomato',
-    localizedNames: { en: 'Tomato', id: 'Tomat' },
+    localizedNames: { en: 'Tomato', id: 'Tomat', tet: 'Tomati' },
     scientificName: 'Solanum lycopersicum',
     category: 'fruiting',
     description: {
@@ -40,7 +40,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'chili',
     commonName: 'Chili',
-    localizedNames: { en: 'Chili Pepper', id: 'Cabai' },
+    localizedNames: { en: 'Chili Pepper', id: 'Cabai', tet: 'Ai-manas' },
     scientificName: 'Capsicum annuum',
     category: 'fruiting',
     description: {
@@ -76,7 +76,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'spinach',
     commonName: 'Spinach',
-    localizedNames: { en: 'Spinach', id: 'Bayam' },
+    localizedNames: { en: 'Spinach', id: 'Bayam', tet: 'Modo-tahan (Bayam)' },
     scientificName: 'Spinacia oleracea',
     category: 'leafy',
     description: {
@@ -112,7 +112,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'mustard_greens',
     commonName: 'Mustard Greens',
-    localizedNames: { en: 'Mustard Greens', id: 'Sawi Hijau' },
+    localizedNames: { en: 'Mustard Greens', id: 'Sawi Hijau', tet: 'Sawi (Sasahik)' },
     scientificName: 'Brassica juncea',
     category: 'leafy',
     description: {
@@ -148,7 +148,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'lettuce',
     commonName: 'Lettuce',
-    localizedNames: { en: 'Lettuce', id: 'Selada' },
+    localizedNames: { en: 'Lettuce', id: 'Selada', tet: 'Selada' },
     scientificName: 'Lactuca sativa',
     category: 'leafy',
     description: {
@@ -184,7 +184,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'cabbage',
     commonName: 'Cabbage',
-    localizedNames: { en: 'Cabbage', id: 'Kubis / Kol' },
+    localizedNames: { en: 'Cabbage', id: 'Kubis / Kol', tet: 'Kobi' },
     scientificName: 'Brassica oleracea var. capitata',
     category: 'leafy',
     description: {
@@ -220,7 +220,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'carrot',
     commonName: 'Carrot',
-    localizedNames: { en: 'Carrot', id: 'Wortel' },
+    localizedNames: { en: 'Carrot', id: 'Wortel', tet: 'Senoura' },
     scientificName: 'Daucus carota',
     category: 'root',
     description: {
@@ -256,7 +256,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'cucumber',
     commonName: 'Cucumber',
-    localizedNames: { en: 'Cucumber', id: 'Timun' },
+    localizedNames: { en: 'Cucumber', id: 'Timun', tet: 'Pipinu (Kaha)' },
     scientificName: 'Cucumis sativus',
     category: 'fruiting',
     description: {
@@ -292,7 +292,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'eggplant',
     commonName: 'Eggplant',
-    localizedNames: { en: 'Eggplant', id: 'Terong' },
+    localizedNames: { en: 'Eggplant', id: 'Terong', tet: 'Karuuk (Terong)' },
     scientificName: 'Solanum melongena',
     category: 'fruiting',
     description: {
@@ -328,7 +328,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'green_beans',
     commonName: 'Green Beans',
-    localizedNames: { en: 'Green Beans', id: 'Buncis / Kacang Panjang' },
+    localizedNames: { en: 'Green Beans', id: 'Buncis / Kacang Panjang', tet: 'Fore' },
     scientificName: 'Phaseolus vulgaris',
     category: 'legume',
     description: {
@@ -364,7 +364,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'basil',
     commonName: 'Basil',
-    localizedNames: { en: 'Basil', id: 'Kemangi' },
+    localizedNames: { en: 'Basil', id: 'Kemangi', tet: 'Ruku (Kemangi)' },
     scientificName: 'Ocimum basilicum',
     category: 'herb',
     description: {
@@ -400,7 +400,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'onion',
     commonName: 'Onion',
-    localizedNames: { en: 'Onion / Shallot', id: 'Bawang' },
+    localizedNames: { en: 'Onion / Shallot', id: 'Bawang', tet: 'Lis' },
     scientificName: 'Allium cepa',
     category: 'allium',
     description: {
@@ -436,7 +436,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'kale',
     commonName: 'Kale',
-    localizedNames: { en: 'Kale', id: 'Kale' },
+    localizedNames: { en: 'Kale', id: 'Kale', tet: 'Kale' },
     scientificName: 'Brassica oleracea var. acephala',
     category: 'leafy',
     description: {
@@ -472,7 +472,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'radish',
     commonName: 'Radish',
-    localizedNames: { en: 'Radish', id: 'Lobak' },
+    localizedNames: { en: 'Radish', id: 'Lobak', tet: 'Lobak' },
     scientificName: 'Raphanus sativus',
     category: 'root',
     description: {
@@ -508,7 +508,7 @@ export const CROP_PROFILES: CropProfile[] = [
   {
     id: 'okra',
     commonName: 'Okra',
-    localizedNames: { en: 'Okra', id: 'Okra' },
+    localizedNames: { en: 'Okra', id: 'Okra', tet: 'Okra' },
     scientificName: 'Abelmoschus esculentus',
     category: 'fruiting',
     description: {
